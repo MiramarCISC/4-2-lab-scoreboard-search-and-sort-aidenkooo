@@ -21,12 +21,12 @@ int calculateTotal(const int scores[], int size) {
 }
 
 double calculateAverage(const int scores[], int size) {
-    // Return 0.0 if the array does not exist or the size is invalid.
+// Return 0.0 if the array does not exist or the size is invalid.
     if (scores == nullptr || !isValidSize(size)) {
         return 0.0;
     }
 
-    // Store the total as a double so the average can include decimals.
+// Store the total as a double so the average can include decimals.
     double total = calculateTotal(scores, size);
 
     return total / size;
@@ -38,7 +38,8 @@ int findLowest(const int scores[], int size) {
         return 0;
     }
 
-    // Assume the first score is the lowest.
+    
+// Assume the first score is the lowest.
     int lowest = scores[0];
 
     // Compare the remaining scores.
